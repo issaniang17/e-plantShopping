@@ -9,6 +9,16 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f0f0f0;
 }
+.disable-button{
+    background-color: gray;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: not-allowed;
+    transition: background-color 0.3s ease-in-out;
+    margin-top: 10px;
+    
+}
 
 /* Navbar */
 .navbar {
